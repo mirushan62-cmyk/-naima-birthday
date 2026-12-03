@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7dce8">
+<title>A Little Surprise for Naima</title>
+<style>
+:root{--pink:#f6cddd;--rose:#d96b98;--lav:#dcd4f5;--ink:#594653;--cream:#fffafc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(145deg,#fff8fb,#f7efff 55%,#fff5f7);overflow-x:hidden}
+button{font:inherit}
+.open-button{display:inline-block;text-decoration:none;border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(100deg,#df8eb0,#b4a0df);color:white;font:600 14px Arial,sans-serif;letter-spacing:.4px;box-shadow:0 8px 22px #c38aa844;cursor:pointer;transition:transform .2s}
+.open-button:active{transform:scale(.97)}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 20px;position:relative;overflow:hidden}
+.glow{position:absolute;width:280px;height:280px;border-radius:50%;filter:blur(55px);opacity:.45;background:#f4c7dc;top:8%;left:-100px}
+.glow.two{background:#d9cff7;top:auto;left:auto;right:-110px;bottom:8%}
+.card{position:relative;max-width:620px;width:100%;padding:42px 25px;border:1px solid #fff;border-radius:28px;background:#ffffffb8;box-shadow:0 18px 60px #9c78951c;backdrop-filter:blur(8px)}
+.eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b76d91}
+h1{font-size:clamp(42px,11vw,76px);line-height:1.02;font-weight:normal;margin:15px 0;color:#a94e79}
+.subtitle{font-size:18px;line-height:1.6;margin:12px auto 25px;max-width:420px}
+button{border:0;border-radius:999px;padding:14px 25px;background:linear-gradient(100deg,#df8eb0,#b4a0df);color:white;font:600 14px Arial,sans-serif;letter-spacing:.4px;box-shadow:0 8px 22px #c38aa844;cursor:pointer;transition:transform .2s}
+button:active{transform:scale(.97)}
+.hint{font:12px Arial,sans-serif;color:#9b8492;margin-top:17px}
+section{padding:72px 20px;text-align:center}
+.section-inner{max-width:680px;margin:auto}
+.kicker{font:600 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b76d91}
+h2{font-size:clamp(30px,7vw,46px);font-weight:normal;color:#a94e79;margin:12px 0 20px}
+p{font-size:17px;line-height:1.8}
+.cake-wrap{font-size:76px;margin:12px 0 5px;filter:drop-shadow(0 8px 12px #dba3c455)}
+.note{background:#ffffffbd;border:1px solid white;border-radius:24px;padding:28px 24px;box-shadow:0 12px 38px #9c789514;text-align:left}
+.note p{margin:0 0 14px}
+.signature{text-align:right;color:#b45f87;font-style:italic}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:25px}
+.tile{min-height:115px;border-radius:18px;background:linear-gradient(145deg,#f8dbe8,#e8e0fb);display:grid;place-items:center;font-size:34px;border:1px solid #fff}
+.tile small{display:block;font:11px Arial,sans-serif;color:#8d6b83;margin-top:6px}
+.surprise{display:none;margin:25px auto 0;padding:25px;background:#fff;border-radius:22px;max-width:470px;box-shadow:0 12px 38px #9c789514}
+.surprise.show{display:block;animation:pop .45s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+footer{padding:35px 20px 50px;text-align:center;color:#a58a9b;font:12px Arial,sans-serif}
+.heart{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:floatUp 5s linear forwards;opacity:.8}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(max-width:430px){.card{padding:36px 20px}.gallery{gap:7px}.tile{min-height:95px;font-size:28px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="glow"></div><div class="glow two"></div>
+  <div class="card">
+    <div class="eyebrow">A little birthday surprise</div>
+    <h1>For Naima<span style="color:#d98bab"> ♡</span></h1>
+    <p class="subtitle">A little corner of the internet, made just to celebrate you.</p>
+    <a class="open-button" href="#birthday">Open your surprise ✨</a>
+    <div class="hint">Made with care • December 23</div>
+  </div>
+</header>
+
+<section id="birthday">
+  <div class="section-inner">
+    <div class="kicker">Today is all about you</div>
+    <h2>Happy Birthday, Naima!</h2>
+    <div class="cake-wrap">🎂</div>
+    <p>Wishing you a day filled with little joys, genuine smiles, warm memories and all the good things you deserve.</p>
+    <p>May the year ahead bring you beautiful opportunities, peaceful days and plenty of reasons to smile. Keep being your own lovely self. 💗</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="kicker">A note for you</div>
+    <h2>A few words from me</h2>
+    <div class="note">
+      <p>Naima, I wanted to do something a little different for your birthday instead of sending just an ordinary message.</p>
+      <p>I hope this small surprise makes you smile. Thank you for the conversations, the laughs and the little moments that make an ordinary day feel special.</p>
+      <p>Enjoy your day, make lovely memories, and never forget that you deserve happiness and kindness.</p>
+      <p class="signature">Have the sweetest birthday! ♡</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="kicker">A little collection of wishes</div>
+    <h2>Three wishes for you</h2>
+    <div class="gallery">
+      <div class="tile">🌷<small>Happiness</small></div>
+      <div class="tile">🦋<small>New beginnings</small></div>
+      <div class="tile">✨<small>Beautiful dreams</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="kicker">One last thing</div>
+    <h2>There's a little more…</h2>
+    <p>Tap below for your final birthday wish.</p>
+    <button id="revealButton" type="button">Reveal the final surprise 💌</button>
+    <div class="surprise" id="surprise">
+      <div style="font-size:45px">💐</div>
+      <h2 style="font-size:32px;margin:8px 0">Keep shining, Naima!</h2>
+      <p>May your smile stay bright, your heart stay hopeful, and your dreams find their way to you. Happy Birthday once again! ❤️</p>
+    </div>
+  </div>
+</section>
+<footer>Made especially for Naima · With warm wishes ♡</footer>
+<script>
+document.getElementById('revealButton').addEventListener('click', function(){
+  const surprise = document.getElementById('surprise');
+  surprise.classList.add('show');
+  this.textContent = 'Your surprise is here! ❤️';
+  this.disabled = true;
+  surprise.scrollIntoView({behavior:'smooth', block:'center'});
+  for(let i=0;i<18;i++){
+    setTimeout(()=>{
+      const h=document.createElement('div');
+      h.className='heart';
+      h.textContent=['♡','💗','✨','🌸'][Math.floor(Math.random()*4)];
+      h.style.left=Math.random()*100+'vw';
+      h.style.fontSize=(16+Math.random()*18)+'px';
+      h.style.animationDuration=(3.5+Math.random()*2)+'s';
+      document.body.appendChild(h);
+      setTimeout(()=>h.remove(),6000);
+    },i*90);
+  }
+});
+</script>
+</body>
+</html>
